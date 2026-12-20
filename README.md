@@ -2,7 +2,7 @@
 
 ### A Multi-Agent Orchestrator that measures what the work really costs
 
-<img src="assets/avatar-assayer.png" alt="The Assayer: a dark-haired figure in a green visor and a dark waistcoat, holding a brass balance with beans in one pan and gold coins in the other, a six-part wheel of ledgers behind" width="230" align="right" />
+<img src="assets/avatar-assayer.png" alt="The Assayer: ka-tet seat portrait in the set's flat illustrated style" width="230" align="right" />
 
 A member repository of the **[ka-tet](https://github.com/indicaindependent/ka-tet)**.
 
