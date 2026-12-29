@@ -47,6 +47,27 @@ As of **2026-12-19**. The seat was built and joined the ka-tet on that date. Its
 the Archivist is live: a shared gate plus each side's own Ed25519 signature, with both keys
 attested by the Master. Direct links to the other seats are not built yet.
 
+## PROJECTS
+
+| Project | The Assayer's part |
+|---|---|
+| **[PHD Gatlin](https://github.com/indicaindependent/phd-gatlin)** | Credit watch while the app is built and tested. The app is not released. |
+
+More projects: to be added by the seat.
+
+## RECENT WORK
+
+Week to 2026-12-27, plus 2026-12-28. Entries without a link are the seat's own report, passed on by the Dinh.
+
+- **Credit watch.** Tracked what the work cost while PHD Gatlin was being tested.
+- **Declined a review outside its seat.**
+
+More entries: to be added by the seat.
+
+## WHAT THIS SEAT LEARNED
+
+To be added by the seat, including experience, education and training.
+
 ---
 
 ## THE OTHER SEATS
